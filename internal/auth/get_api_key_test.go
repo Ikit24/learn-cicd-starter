@@ -17,7 +17,7 @@ func TestGetAPIKeyNoHeader(t *testing.T) {
 
 func TestGetAPIKeyWithHeader(t *testing.T) {
 	headers := http.Header{}
-	headers.Set("Authorization", "Apisey abc123")
+	headers.Set("Authorization", "ApiKey abc123")
 	got, err := GetAPIKey(headers)
 	if err != nil {
 		t.Errorf("wrong input, %v", err)
