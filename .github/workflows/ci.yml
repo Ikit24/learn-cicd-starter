@@ -20,7 +20,14 @@ jobs:
 
       - name: Show go version
         run: go test ./... -cover
-    Style:
+  style:
+     name: Style
+     runs-on: ubuntu-latest
+
+     steps:
+      - name: Check out code
+        uses: actions/checkout@v6
+
       - name: Set up Go
         uses: actions/setup-go@v6
         with:
