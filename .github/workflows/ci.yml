@@ -20,7 +20,7 @@ jobs:
 
       - name: Show go version
         run: go test ./... -cover
-    Sytle:
+    Style:
       - name: Set up Go
         uses: actions/setup-go@v6
         with:
